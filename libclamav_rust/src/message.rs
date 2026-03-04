@@ -1,4 +1,4 @@
-#![allow(
+#[allow(
     dead_code,
     non_camel_case_types,
     non_snake_case,
@@ -6,7 +6,7 @@
     unused_assignments,
     unused_mut
 )]
-#![feature(extern_types, linkage, raw_ref_op)]
+use c2rust_bitfields::BitfieldStruct;
 extern "C" {
     pub type _IO_wide_data;
     pub type _IO_codecvt;
