@@ -439,7 +439,6 @@ if(ENABLE_SHARED_LIB)
             yara
             bytecode_runtime
             ${LIBMSPACK}
-            ClamAV::libclamav_rust
             ClamAV::libunrar_iface_iface
             OpenSSL::SSL
             OpenSSL::Crypto
@@ -447,7 +446,9 @@ if(ENABLE_SHARED_LIB)
             BZip2::BZip2
             PCRE2::pcre2
             LibXml2::LibXml2
-            JSONC::jsonc )
+            JSONC::jsonc
+        PRIVATE
+            ClamAV::libclamav_rust )
 
     if(WIN32)
         target_link_libraries( clamav
